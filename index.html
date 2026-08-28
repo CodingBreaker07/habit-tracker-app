@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HABIT TRACKER</title>
+    <meta name="description" content="An application built with Google AI Studio." />
+    <meta property="og:title" content="HABIT TRACKER" />
+    <meta property="og:description" content="An application built for tracking habits." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Early catch for sandbox Vite websocket disconnects
+      window.addEventListener('unhandledrejection', function (e) {
+        var msg = (e.reason && (e.reason.message || e.reason)) || '';
+        if (typeof msg === 'string' && (msg.includes('WebSocket') || msg.includes('vite') || msg.includes('ws'))) {
+          e.preventDefault();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/frontend/src/main.tsx"></script>
+  </body>
+</html>
+

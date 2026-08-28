@@ -1,0 +1,7 @@
+{
+  "name": "Habit Tracker",
+  "description": "Timezone-aware habit tracking application enforcing local-day streak calculations, backfilling, and completion analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
